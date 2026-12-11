@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closures</title>
+</head>
+<body>
+    <h1>Closures</h1>
+    <script>
+        //Ex-1
+        function greet(){
+            let message = "Good Morning"
+            return function(){
+                return message
+            }
+        }
+
+        let msg = greet()
+        console.log(msg())
+        console.log(msg())
+        console.log(msg())
+
+
+        //Ex -2
+        function count(){
+            let num = 1;
+            return function count(){
+                return num++
+            }
+        }
+
+        let x = count()
+        console.log(x())
+        console.log(x())
+
+        //Ex - 3
+        function bankAccount(money){
+            let balance = money
+            return {
+                deposite(amount){
+                    balance = balance + amount
+                    return balance
+                },
+                withdraw(amount){
+                    balance -= amount
+                    return balance
+                },
+                show(){
+                    return balance
+                }
+            }
+        }
+
+        let acc = bankAccount(2000)
+        acc.deposite(500)
+        console.log(acc.show())
+        acc.withdraw(500)
+        console.log(acc.show())
+    </script>
+</body>
+</html>

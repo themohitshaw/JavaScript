@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback Function</title>
+</head>
+<body>
+    <h1>Callback Function</h1>
+
+    <script>
+        function greet(name , callback){
+            console.log(name + " Welcome");
+            callback();
+        }
+
+        greet("Mohit", function(){
+            console.log("Callback finished")
+        })
+
+
+        function process(callback){
+            console.log("I am processing")
+
+            setTimeout(callback , 2000)
+        }
+        process(function(){
+            console.log("callback finished")
+        })
+    </script>
+</body>
+</html>

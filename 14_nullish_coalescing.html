@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nullish coalescing</title>
+</head>
+<body>
+    <h1>Nullish coalescing (??)</h1>
+    <a href="https://youtu.be/vMK7rjQeK8o">Video Link</a>
+    <script>
+        let data = 10
+        console.log(data)  //Everything is fine now
+
+        data = 0
+        // console.log(data || "There is no data")  //Problem here i want 0 as a valid number but it doesn't return data
+
+        console.log(data ?? "There is no data")
+    </script>
+</body>
+</html>

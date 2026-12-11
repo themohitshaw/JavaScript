@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optional Chaining</title>
+</head>
+<body>
+    <h1>Optional Chaining (?.)</h1>
+    <a href="https://youtu.be/vMK7rjQeK8o">Video Link</a>
+    <script>
+        let student = {
+            name : "Mohit" ,
+            age : 26,
+            course: "MTech",
+            address:{
+                city:"BLS",
+                state:"Odisha"
+            }
+        }
+
+
+        console.log(student.name)
+        // console.log(student.address.city)  //Error
+        console.log(student.address?.city)  //Success
+
+        let arr = [10,20,40]
+        arr = null
+        // console.log(arr[0])  //Error
+        console.log(arr?.[0])   // Success
+
+
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>type conversion</title>
+</head>
+<body>
+    <h1>Type conversion</h1>
+    <script>
+        //Type conversion to Number
+        console.log(Number("23"))  //23
+        console.log(Number(true))  //1
+        console.log(Number(false))  //0
+        console.log(Number("abc"))  //Nan
+        console.log(parseInt("10px")) //10
+        console.log(parseFloat("7.5pg")) //7.5
+        console.log(+"7") //7
+
+        //Type conversion to string
+        console.log(typeof String(123)) //"123"
+        console.log(typeof (145).toString())
+
+        //Type conversion to boolean
+        console.log(Boolean(1))
+        console.log(Boolean(""))
+
+    </script>
+</body>
+</html>

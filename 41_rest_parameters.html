@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Parameters</title>
+</head>
+<body>
+    <h1>Rest Parameters</h1>
+    <script>
+        function sum_num(...numbers){
+            sum = 0
+            for (const num of numbers){
+                sum = sum + num
+            }
+            return sum
+        }
+
+        console.log(sum_num(13,12,11))
+        console.log(sum_num(3,2,1));
+        
+    </script>
+</body>
+</html>
